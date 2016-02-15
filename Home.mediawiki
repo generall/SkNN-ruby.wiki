@@ -1,4 +1,4 @@
-Structured k-Nearest Neighbors (SkNN) - это алгоритм машинного обучения, обобщающий алгоритм ближайщих соседей на стукрутированные данные. Данная библиотера реализует классификацию последовательностей, элементы которых представленны в виде наборов признаков фиксированной длинны.
+'''Structured k-Nearest Neighbors (SkNN)''' - это алгоритм машинного обучения, обобщающий алгоритм ближайщих соседей на стукрутированные данные. Данная библиотера реализует классификацию последовательностей, элементы которых представленны в виде наборов признаков фиксированной длинны.
 
 Алгоритм может использоваться как для классификации последовательностей, так и для классификации отдельных элементов последовательностей (labeling).
 
@@ -38,10 +38,22 @@ Structured k-Nearest Neighbors (SkNN) - это алгоритм машинног
 * Количество символов: 10 (цифры);
 * 200 обучающих последовательностей;
 * 40 тестовых;
-* Достигнутая точность: *92.5%*;
+* Достигнутая точность: '''92.5%''';
 
-
-
+POS-tagging с использованием набора данных CoNLL2000.
+* в качестве признаков бралось окно [-2..2] в последовательности от исходных признаков набора данных
+* Точность в сравнении с CRF:
+** 1 feature
+*** 0.70 - 
+*** 0.71 - overlap
+*** 0.67 - weighted with IG overlap
+*** 0.85 - CRF
+** -2..2 features
+*** ''0.92'' - CRF
+*** '''0.95''' - SkNN overlap
+*** 0.62 - SkNN weighted with IG overlap
+*** 0.92 - SkNN weighted with IGRatio overlap
+*** '''0.97''' - SkNN MVDM
 
 == Источники ==
 
@@ -86,4 +98,22 @@ year = "2013",
 title = "{UCI} Machine Learning Repository",
 url = "http://archive.ics.uci.edu/ml",
 institution = "University of California, Irvine, School of Information and Computer Sciences" } 
+```
+
+```
+@inproceedings{TjongKimSang:2000:ICS:1117601.1117631,
+ author = {Tjong Kim Sang, Erik F. and Buchholz, Sabine},
+ title = {Introduction to the CoNLL-2000 Shared Task: Chunking},
+ booktitle = {Proceedings of the 2Nd Workshop on Learning Language in Logic and the 4th Conference on Computational Natural Language Learning - Volume 7},
+ series = {ConLL '00},
+ year = {2000},
+ location = {Lisbon, Portugal},
+ pages = {127--132},
+ numpages = {6},
+ url = {http://dx.doi.org/10.3115/1117601.1117631},
+ doi = {10.3115/1117601.1117631},
+ acmid = {1117631},
+ publisher = {Association for Computational Linguistics},
+ address = {Stroudsburg, PA, USA},
+} 
 ```
