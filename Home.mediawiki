@@ -40,3 +40,26 @@ Structured k-Nearest Neighbors (SkNN) - это алгоритм машинног
 ```
 
 ```
+@article{lin1994tv,
+  title={The TV-tree: An index structure for high-dimensional data},
+  author={Lin, King Ip and Jagadish, Hosagrahar V and Faloutsos, Christos},
+  journal={The VLDB Journal—The International Journal on Very Large Data Bases},
+  volume={3},
+  number={4},
+  pages={517--542},
+  year={1994},
+  publisher={Springer-Verlag New York, Inc.}
+}
+```
+```
+@article{daelemans1997igtree,
+  title={IGTree: using trees for compression and classification in lazy learning algorithms},
+  author={Daelemans, Walter and Van Den Bosch, Antal and Weijters, Ton},
+  journal={Artificial intelligence review},
+  volume={11},
+  number={1-5},
+  pages={407--423},
+  year={1997},
+  publisher={Springer}
+}
+```
